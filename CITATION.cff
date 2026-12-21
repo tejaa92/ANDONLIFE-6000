@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "ANDONLIFE-6000: A Synthetic Andon Event-Lifecycle Dataset for Exception-Management Research"
+type: dataset
+authors:
+  - family-names: "Chayanam"
+    given-names: "Surya Teja"
+    orcid: "https://orcid.org/0009-0006-1284-0770"
+    affiliation: "YASH Technologies, Peoria, IL, USA"
+version: "4"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.23649337"
+url: "https://github.com/tejaa92/ANDONLIFE-6000"
+repository-code: "https://github.com/tejaa92/ANDONLIFE-6000"
+license: CC-BY-4.0
+abstract: "A fully synthetic dataset of 6,000 Andon exception-management events with complete event lifecycles, built to support research on exception-management process analysis, event-lifecycle modeling, and closed-loop manufacturing operations. No real operational, personal, or proprietary manufacturing data are included."
+keywords:
+  - andon
+  - exception management
+  - event lifecycle
+  - synthetic dataset
+  - manufacturing operations
